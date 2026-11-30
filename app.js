@@ -4,6 +4,17 @@
  */
 
 document.addEventListener("DOMContentLoaded", () => {
+  /* Deadline countdown chips (days only) */
+  document.querySelectorAll('.deadline-chip').forEach(function (el) {
+    var end = new Date(el.dataset.deadline + 'T23:59:59+05:30');
+    var days = Math.ceil((end - new Date()) / 86400000);
+    if (days < 0) return;
+    el.querySelector('.dl-num').textContent = days === 0 ? 'Last day' : days;
+    if (days === 0) el.querySelector('.dl-label').textContent = 'to submit';
+    else if (days === 1) el.querySelector('.dl-label').textContent = 'day left to submit';
+    el.hidden = false;
+  });
+
   /* ==========================================================================
      1. CUSTOM CINEMA VIEWFINDER CURSOR & MULTI-WAVE CLICK RIPPLE
      ========================================================================== */

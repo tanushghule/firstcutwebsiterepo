@@ -2822,3 +2822,6 @@ html.fc-intro-on, html.fc-intro-on body { overflow: hidden; }
   font-size: 0.9rem;
   font-weight: 600;
 }
+
+.deadline-chip { display: inline-flex; align-items: baseline; gap: .4rem; margin: 0 0 .75rem; padding: .35rem .75rem; border: 1px solid var(--color-yellow-base); border-radius: 999px; font-size: .9rem; font-weight: 600; color: #F4EFE6; }
+.deadline-chip .dl-num { font-size: 1.15rem; font-weight: 800; color: var(--color-yellow-base); }

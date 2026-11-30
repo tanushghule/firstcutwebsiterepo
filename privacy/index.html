@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>if(location.pathname==='/index.html'){history.replaceState(null,'','/'+location.search+location.hash);}</script>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -165,7 +166,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
   
   <!-- CSS -->
-  <link rel="stylesheet" href="/styles.css?v=3.20.0">
+  <link rel="stylesheet" href="/styles.css?v=3.21.0">
 </head>
 <body>
   <!-- Intro slate: plays once per visit, skipped for reduced motion. Click or any key skips it. -->
@@ -375,6 +376,7 @@
                 </div>
               </div>
             </h1>
+            <p class="deadline-chip" data-deadline="2027-01-10" hidden><span class="dl-num"></span> <span class="dl-label">days left to submit</span></p>
             <a href="/submissions/#film-submission-form-box" class="btn-primary hero-cta-mobile" data-page-target="submissions">Submit Your Film &rarr;</a>
           </div>
         </div>
@@ -396,6 +398,7 @@
               <span class="status-pill-gold">FREE ENTRY</span>
             </div>
             <p>Opening Date: <strong>21 Oct 2026</strong> &bull; Final Deadline: <strong>10 Jan 2027 (IST)</strong>. Submit on our website, or on FilmFreeway if you prefer.</p>
+            <p class="deadline-chip" data-deadline="2027-01-10" hidden><span class="dl-num"></span> <span class="dl-label">days left to submit</span></p>
             <a href="/submissions/#film-submission-form-box" class="btn-primary" id="hero-register-btn" data-page-target="submissions">Submit Your Film &rarr;</a>
           </div>
         </div>
@@ -1703,7 +1706,7 @@
   <script src="/upload.js?v=2.1.0"></script>
   <script src="/wizard.js?v=1.0.4"></script>
   <script src="/consent.js?v=1.0.0"></script>
-  <script src="/app.js?v=3.7.0"></script>
+  <script src="/app.js?v=3.8.0"></script>
   <script src="/reveal.js?v=1.0.1"></script>
 
   <script>
